@@ -1,10 +1,8 @@
 export default function App() {
   return (
-    <div style={{ padding: 24 }}>
-      <h1 style={{ margin: 0 }}>FlagDock</h1>
-      <p style={{ marginTop: 8, opacity: 0.8 }}>
-        not sure what scope yet but probably flags list + some demo
-      </p>
+    <div className="p-4">
+      <h1 className="text-lg font-semibold text-slate-100">FlagDock</h1>
+      <p className="text-sm text-slate-500">layout shell, still empty</p>
     </div>
   )
 }
