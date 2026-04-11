@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
-  body { @apply m-0 min-h-screen bg-slate-950 text-slate-200 antialiased; }
-  #root { @apply min-h-screen; }
+  body {
+    @apply m-0 min-h-screen bg-slate-950 text-slate-200 antialiased;
+  }
+  #root {
+    @apply min-h-screen;
+  }
 }
