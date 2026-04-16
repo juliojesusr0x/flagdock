@@ -27,7 +27,7 @@ export default function App() {
             <h1 className="text-lg font-semibold tracking-tight text-slate-100">
               FlagDock
             </h1>
-            <p className="text-xs text-slate-500">Feature flags for relase workflow</p>
+            <p className="text-xs text-slate-500">Feature flags for release workflow</p>
           </div>
           <div className="flex flex-wrap items-center gap-3 text-xs">
             <div className="flex items-center gap-1.5">
