@@ -11,5 +11,3 @@ export function evaluateFlag(
   }
   return { value: flag.enabled, source: 'remote' }
 }
-
-// not using rollout hash here (demo)
