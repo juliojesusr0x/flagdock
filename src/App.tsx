@@ -22,7 +22,7 @@ export default function App() {
   return (
     <div className="flex min-h-screen flex-col">
       <header className="shrink-0 border-b border-slate-800 bg-slate-950/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3">
           <div>
             <h1 className="text-lg font-semibold tracking-tight text-slate-100">
               FlagDock
