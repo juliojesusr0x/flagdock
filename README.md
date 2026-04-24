@@ -1,4 +1,3 @@
-<!-- draft -->
 # FlagDock
 
 ## What this project is
