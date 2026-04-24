@@ -128,10 +128,11 @@ export const useFlagStore = create<FlagState>()(
       removeOverride: (key) => {
         set((s) => {
           if (!s.overrides[key]) return s
-          const { [key]: _, ...rest } = s.overrides
+          const next = { ...s.overrides }
+          delete next[key]
           const audit = newAudit({ flagKey: key, type: 'override_removed' })
           return {
-            overrides: rest,
+            overrides: next,
             auditLog: [audit, ...s.auditLog],
           }
         })
