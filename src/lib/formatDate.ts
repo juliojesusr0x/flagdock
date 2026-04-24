@@ -35,5 +35,3 @@ export function formatDateTime(iso: string): string {
     timeStyle: 'short',
   }).format(d)
 }
-
-// formatDate ok
